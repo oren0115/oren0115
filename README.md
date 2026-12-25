@@ -19,6 +19,6 @@ status  : online
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=oren0115&hide_border=true&background=05010a&stroke=3b0a45&ring=ff2ec8&fire=d6ff3f&currStreakLabel=00f6ff&sideLabels=e8f7ff&currStreakNum=e8f7ff&sideNums=00f6ff&dates=8aa0b8" alt="GitHub streak for oren0115" />
+<img src="./profile/streak.svg" alt="GitHub streak for oren0115" />
 
 </div>
